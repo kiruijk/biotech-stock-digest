@@ -1,13 +1,13 @@
 {
   "symbol": "XBI",
   "name": "SPDR S&P Biotech ETF",
-  "price": 156.55,
-  "updatedAt": "2026-12-10T20:21:17.120Z",
+  "price": 156.02,
+  "updatedAt": "2026-12-11T20:33:08.121Z",
   "stats": {
     "peak": 169.6,
     "peakDate": "2026-08-19",
     "fromPeak": -8,
-    "fromLow": 32,
+    "fromLow": 31,
     "sinceAdded": null
   }
 }
